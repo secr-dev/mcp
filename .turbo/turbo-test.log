@@ -1,0 +1,14 @@
+
+> @secr/mcp@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/gerardmccarthy/Development/secr/secr/integrations/mcp
+
+ ✓ src/__tests__/tools.test.ts (31 tests) 36ms
+
+ Test Files  1 passed (1)
+      Tests  31 passed (31)
+   Start at  08:23:50
+   Duration  2.59s (transform 384ms, setup 0ms, collect 698ms, tests 36ms, environment 0ms, prepare 320ms)
+
